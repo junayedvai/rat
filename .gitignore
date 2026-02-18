@@ -1,0 +1,36 @@
+# Large executable files
+*.exe
+*.dll
+*.so
+*.dylib
+
+# PyInstaller build files
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Large files (> 50MB)
+*.pkg
+*.zip
+*.tar.gz
